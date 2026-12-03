@@ -177,7 +177,7 @@ Markdown format:
 
 * Unsupervised Deep Embedding for Clustering Analysis.
   [\[pdf\]](https://arxiv.org/pdf/1511.06335.pdf)
-  [\[code\]](https://github.com/piiswrong/dec) ⭐ 489 | 🐛 19 | 🌐 Jupyter Notebook | 📅 2019-12-01
+  [\[code\]](https://github.com/piiswrong/dec) ⭐ 488 | 🐛 19 | 🌐 Jupyter Notebook | 📅 2019-12-01
   * Junyuan Xie, Ross Girshick, and Ali Farhadi. *ICML 2016*
 
 * Joint Unsupervised Learning of Deep Representations and Image Clusters.
@@ -432,7 +432,7 @@ Markdown format:
 
 * On Mutual Information Maximization for Representation Learning
   [\[pdf\]](https://arxiv.org/pdf/1907.13625.pdf)
-  [\[code\]](https://github.com/google-research/google-research/tree/master/mutual_information_representation_learning) ⭐ 39,625 | 🐛 2,026 | 🌐 Jupyter Notebook | 📅 2026-11-30
+  [\[code\]](https://github.com/google-research/google-research/tree/master/mutual_information_representation_learning) ⭐ 39,633 | 🐛 2,026 | 🌐 Jupyter Notebook | 📅 2026-12-02
   * Michael Tschannen, Josip Djolonga, Paul K. Rubenstein, Sylvain Gelly, Mario Lucic. *ICLR 2020*
 
 * Momentum Contrast for Unsupervised Visual Representation Learning
@@ -457,7 +457,7 @@ Markdown format:
 
 * Bootstrap Your Own Latent: A New Approach to Self-Supervised Learning
   [\[pdf\]](https://arxiv.org/abs/2006.07733)
-  [\[unofficial-code\]](https://github.com/lucidrains/byol-pytorch) ⭐ 1,898 | 🐛 41 | 🌐 Python | 📅 2026-04-27
+  [\[unofficial-code\]](https://github.com/lucidrains/byol-pytorch) ⭐ 1,900 | 🐛 41 | 🌐 Python | 📅 2026-04-27
   * Jean-Bastien Grill, Florian Strub, Florent Altché, Corentin Tallec, Pierre H. Richemond, Elena Buchatskaya, Carl Doersch, Bernardo Avila Pires, Zhaohan Daniel Guo, Mohammad Gheshlaghi Azar, Bilal Piot, Koray Kavukcuoglu, Rémi Munos, Michal Valko. *NeurIPS 2020, Oral*
 
 * SCAN: Learning to Classify Images without Labels
@@ -840,7 +840,7 @@ Markdown format:
 
 * Geometry-Aware Learning of Maps for Camera Localization.
   [\[pdf\]](https://arxiv.org/abs/1712.03342)
-  [\[code\]](https://github.com/NVlabs/geomapnet) ⭐ 360 | 🐛 9 | 🌐 Python | 📅 2021-07-27
+  [\[code\]](https://github.com/NVlabs/geomapnet) ⭐ 361 | 🐛 9 | 🌐 Python | 📅 2021-07-27
   * Samarth Brahmbhatt, Jinwei Gu, Kihwan Kim, James Hays, and Jan Kautz. CVPR 2018
 
 * Unsupervised CNN for Single View Depth Estimation: Geometry to the Rescue.
@@ -956,7 +956,7 @@ Markdown format:
 
 * Self-supervised Learning for Human Activity Recognition Using 700,000 Person-days of Wearable Data
   [\[pdf\]](https://arxiv.org/abs/2206.02909)
-  [\[code\]](https://github.com/OxWearables/ssl-wearables) ⭐ 172 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2024-10-24
+  [\[code\]](https://github.com/OxWearables/ssl-wearables) ⭐ 173 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2024-10-24
   * Hang Yuan\*, Shing Chan\*, Andrew P. Creagh, Catherine Tong, David A. Clifton, Aiden Doherty
 
 * Multi-Task Self-Supervised Object Detection via Recycling of Bounding Box Annotations.
@@ -1297,12 +1297,12 @@ Markdown format:
 
 * Mockingjay: Unsupervised Speech Representation Learning with Deep Bidirectional Transformer Encoders
   [\[pdf\]](https://arxiv.org/abs/1910.12638)
-  [\[code\]](https://github.com/s3prl/s3prl) ⭐ 2,573 | 🐛 73 | 🌐 Python | 📅 2026-03-12
+  [\[code\]](https://github.com/s3prl/s3prl) ⭐ 2,571 | 🐛 73 | 🌐 Python | 📅 2026-03-12
   * Andy T. Liu, Shu-wen Yang, Po-Han Chi, Po-chun Hsu, Hung-yi Lee. *ICASSP 2020*
 
 * TERA: Self-Supervised Learning of Transformer Encoder Representation for Speech
   [\[pdf\]](https://arxiv.org/abs/2007.06028)
-  [\[code\]](https://github.com/s3prl/s3prl) ⭐ 2,573 | 🐛 73 | 🌐 Python | 📅 2026-03-12
+  [\[code\]](https://github.com/s3prl/s3prl) ⭐ 2,571 | 🐛 73 | 🌐 Python | 📅 2026-03-12
   * Andy T. Liu, Shang-Wen Li, Hung-yi Lee. *IEEE/ACM TASLP 2021*
 
 * Unsupervised Pretraining Transfers Well Across Languages
@@ -1366,7 +1366,7 @@ Markdown format:
 
 * A Transformer-Based Framework for Multivariate Time Series Representation Learning
   [\[pdf\]](https://arxiv.org/pdf/2010.02803.pdf)
-  [\[code\]](https://github.com/gzerveas/mvts_transformer) ⭐ 876 | 🐛 35 | 🌐 Python | 📅 2026-04-29
+  [\[code\]](https://github.com/gzerveas/mvts_transformer) ⭐ 877 | 🐛 35 | 🌐 Python | 📅 2026-04-29
   * Zerveas, George, Srideepika Jayaraman, Dhaval Patel, Anuradha Bhamidipaty, and Carsten Eickhoff. *KDD 2021*
 
 * Time-Series Representation Learning via Temporal and Contextual Contrasting
@@ -1393,7 +1393,7 @@ Markdown format:
 
 * GraphMAE: Self-supervised Masked Graph Autoencoders
   [\[pdf\]](https://arxiv.org/pdf/2205.10803.pdf)
-  [\[code\]](https://github.com/THUDM/GraphMAE) ⭐ 594 | 🐛 11 | 🌐 Python | 📅 2023-04-12
+  [\[code\]](https://github.com/THUDM/GraphMAE) ⭐ 595 | 🐛 11 | 🌐 Python | 📅 2023-04-12
   * Zhenyu Hou, Xiao Liu, Yukuo Ceng, Yuxiao Dong, Hongxia Yang, Chunjie Wang, Jie Tang. *KDD 2022*
 
 * GPT-GNN: Generative Pre-Training of Graph Neural Networks
@@ -1403,7 +1403,7 @@ Markdown format:
 
 * Deep Graph Contrastive Representation Learning
   [\[pdf\]](http://arxiv.org/abs/2006.04131)
-  [\[code\]](https://github.com/CRIPAC-DIG/GRACE) ⭐ 359 | 🐛 7 | 🌐 Python | 📅 2024-04-25
+  [\[code\]](https://github.com/CRIPAC-DIG/GRACE) ⭐ 360 | 🐛 7 | 🌐 Python | 📅 2024-04-25
   * Yanqiao Zhu, Yichen Xu, Feng Yu, Qiang Liu, Shu Wu, Liang Wang. *ICML 2020 Workshop*
 
 * Self-Supervised Hyperboloid Representations from Logical Queries over Knowledge Graphs
@@ -1481,4 +1481,4 @@ To the extent possible under law, [Zhongzheng Ren](https://jason718.github.io/) 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._

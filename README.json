@@ -72,7 +72,7 @@
                     "open_issues": 19,
                     "owner": "piiswrong",
                     "repo": "dec",
-                    "stars": 489,
+                    "stars": 488,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T14:36:46.020Z"
@@ -279,7 +279,7 @@
                     "open_issues": 10,
                     "owner": "facebookresearch",
                     "repo": "deepcluster",
-                    "stars": 1739,
+                    "stars": 1738,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T14:36:46.020Z"
@@ -818,11 +818,11 @@
                     "id": 151619717,
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-30T23:25:38Z",
+                    "last_commit": "2026-12-02T20:22:56Z",
                     "open_issues": 2026,
                     "owner": "google-research",
                     "repo": "google-research",
-                    "stars": 39625,
+                    "stars": 39633,
                     "topics": [
                       "ai",
                       "machine-learning",
@@ -926,7 +926,7 @@
                     "open_issues": 42,
                     "owner": "facebookresearch",
                     "repo": "swav",
-                    "stars": 2091,
+                    "stars": 2090,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T14:36:46.020Z"
@@ -947,7 +947,7 @@
                     "open_issues": 41,
                     "owner": "lucidrains",
                     "repo": "byol-pytorch",
-                    "stars": 1898,
+                    "stars": 1900,
                     "topics": [
                       "artificial-intelligence",
                       "deep-learning",
@@ -2162,7 +2162,7 @@
                 "open_issues": 9,
                 "owner": "NVlabs",
                 "repo": "geomapnet",
-                "stars": 360,
+                "stars": 361,
                 "topics": [
                   "computer-vision",
                   "cvpr2018",
@@ -2406,7 +2406,7 @@
                 "open_issues": 6,
                 "owner": "OxWearables",
                 "repo": "ssl-wearables",
-                "stars": 172,
+                "stars": 173,
                 "topics": [
                   "accelerometer",
                   "deep-learning",
@@ -2564,7 +2564,7 @@
             "open_issues": 879,
             "owner": "google-research",
             "repo": "bert",
-            "stars": 40017,
+            "stars": 40016,
             "topics": [
               "google",
               "natural-language-processing",
@@ -2794,7 +2794,7 @@
             "open_issues": 73,
             "owner": "s3prl",
             "repo": "s3prl",
-            "stars": 2573,
+            "stars": 2571,
             "topics": [
               "apc",
               "cpc",
@@ -2836,7 +2836,7 @@
             "open_issues": 73,
             "owner": "s3prl",
             "repo": "s3prl",
-            "stars": 2573,
+            "stars": 2571,
             "topics": [
               "apc",
               "cpc",
@@ -2995,7 +2995,7 @@
             "open_issues": 35,
             "owner": "gzerveas",
             "repo": "mvts_transformer",
-            "stars": 876,
+            "stars": 877,
             "topics": []
           },
           "first_seen": "2026-08-28T14:36:46.020Z"
@@ -3141,7 +3141,7 @@
             "open_issues": 11,
             "owner": "THUDM",
             "repo": "GraphMAE",
-            "stars": 594,
+            "stars": 595,
             "topics": [
               "deep-learning",
               "graph-neural-networks",
@@ -3193,7 +3193,7 @@
             "open_issues": 7,
             "owner": "CRIPAC-DIG",
             "repo": "GRACE",
-            "stars": 359,
+            "stars": 360,
             "topics": [
               "contrastive-learning",
               "deep-learning",
@@ -3250,7 +3250,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T19:58:26.860Z",
+    "last_updated": "2026-12-03T01:08:10.523Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome self-supervised methods",
